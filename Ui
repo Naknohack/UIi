@@ -1,0 +1,51 @@
+-- Load Orion UI Library
+local OrionLib = loadstring(game:HttpGet("https://raw.githubusercontent.com/shlexware/Orion/main/source"))()
+
+-- Tạo cửa sổ chính
+local Window = OrionLib:MakeWindow({
+    Name = "BananaCat Hub",
+    HidePremium = false,
+    SaveConfig = true,
+    ConfigFolder = "BananaCat"
+})
+
+-- Tab chính
+local MainTab = Window:MakeTab({
+    Name = "Main",
+    Icon = "rbxassetid://4483345998",
+    PremiumOnly = false
+})
+
+-- Ví dụ thêm toggle trống
+MainTab:AddToggle({
+    Name = "Chức năng 1",
+    Default = false,
+    Callback = function(Value)
+        -- để trống
+    end
+})
+
+-- Ví dụ thêm button trống
+MainTab:AddButton({
+    Name = "Nút bấm",
+    Callback = function()
+        -- để trống
+    end
+})
+
+-- Ví dụ thêm slider trống
+MainTab:AddSlider({
+    Name = "Thanh chỉnh",
+    Min = 0,
+    Max = 100,
+    Default = 50,
+    Color = Color3.fromRGB(255,255,255),
+    Increment = 1,
+    ValueName = "giá trị",
+    Callback = function(Value)
+        -- để trống
+    end
+})
+
+-- Khởi động UI
+OrionLib:Init()
